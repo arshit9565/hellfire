@@ -1,0 +1,20 @@
+{
+  "name": "hellfire",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HELLFIRE - 3D Offline 1v1 Arcade Fighting Game Prototype",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

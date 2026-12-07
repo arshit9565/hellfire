@@ -1,0 +1,25 @@
+{
+  "id": "brimstone_sanctum",
+  "name": "BRIMSTONE SANCTUM",
+  "subtitle": "Octagonal Infernal Temple",
+  "description": "An ancient black-stone temple ring veined with blood-red magma fissures and ringed by dark purple spirit torches.",
+  "bounds": {
+    "shape": "octagon",
+    "radius": 6.4,
+    "wallHeight": 2.4
+  },
+  "visuals": {
+    "floorColor": "#09090B",
+    "accentColor": "#C8001E",
+    "secondaryGlowColor": "#8A2BE2",
+    "wallColor": "#141418",
+    "fogColor": "#09090B",
+    "fogDensity": 0.042,
+    "ambientColor": "#28141C",
+    "ambientIntensity": 0.85,
+    "architecture": "temple_octagon",
+    "pillarCount": 8,
+    "torchColor": "#7B1FA2",
+    "brazierColor": "#DC143C"
+  }
+}
